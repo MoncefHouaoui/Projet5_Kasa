@@ -7,7 +7,11 @@ function Collapse({ title, children, defaultOpen = false }) {
     <div className="collapse">
       <button className="collapse__header" type="button" onClick={() => setOpen(!open)}>
         <span>{title}</span>
-        <span className={`collapse__arrow ${open ? 'collapse__arrow--open' : ''}`}>⌃</span>
+        <span className={`collapse__arrow ${open ? 'collapse__arrow--open' : ''}`} aria-hidden="true">
+  <svg viewBox="0 0 24 24" className="collapse__arrow-icon">
+    <path d="M6 14L12 8L18 14" />
+  </svg>
+</span>
       </button>
 
       <div className={`collapse__content ${open ? 'collapse__content--open' : ''}`}>

@@ -5,8 +5,8 @@ import Collapse from '../components/Collapse'
 import RatingStars from '../components/RatingStars'
 
 function Accommodation() {
-  const { id } = useParams()
-  const logement = logements.find((item) => item.id === id)
+  const { num } = useParams()
+  const logement = logements.find((item) => item.id === num)
 
   if (!logement) {
     return <Navigate to="/404" replace />
